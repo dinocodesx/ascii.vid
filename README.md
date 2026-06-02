@@ -2,8 +2,6 @@
 
 A high-performance, real-time web-based application that converts video files into expressive ASCII art. Built with modern web technologies, it allows for deep customization of the ASCII output with features like edge detection, color mapping, and frame-by-frame export.
 
-![ASCII Video Converter Preview](src/assets/hero.png)
-
 ## 🚀 Key Features
 
 - **Real-time Conversion**: Process and display video as ASCII art in real-time using HTML5 Canvas.
